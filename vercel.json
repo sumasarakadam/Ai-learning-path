@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/backend/server.js"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/frontend/frontend1/dist/$1"
+    }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false
+}

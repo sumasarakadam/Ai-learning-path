@@ -30,7 +30,15 @@ app.use((req, res, next) => {
   next();
 });
 
-await initDatabase();
+// Init database and MongoDB only once at module level
+// Vercel serverless environment will reuse the connection across invocations until the function is idle
+try {
+  await initDatabase();
+  console.log('PostgreSQL storage initialized');
+} catch (err) {
+  console.error('PostgreSQL initialization failed:', err.message);
+}
+
 connectMongo().catch(err => console.error('MongoDB initial connection failed:', err.message));
 
 app.use('/api/quizzes', quizRoutes);
@@ -46,6 +54,12 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'Server running' });
 });
 
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
-});
+// For local development only, skip listen in Vercel environment
+if (process.env.NODE_ENV !== 'production' && !process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Server running on http://localhost:${PORT}`);
+  });
+}
+
+// Export for Vercel
+export default app;
