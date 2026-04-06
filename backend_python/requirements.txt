@@ -1,0 +1,13 @@
+flask
+flask-cors
+python-dotenv
+numpy
+pandas
+scikit-learn
+transformers
+openai
+faiss-cpu
+chromadb
+sentence-transformers
+torch
+requests

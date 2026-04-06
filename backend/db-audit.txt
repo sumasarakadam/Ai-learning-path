@@ -1,0 +1,44 @@
+﻿[dotenv@17.3.1] injecting env (14) from .env -- tip: ≡ƒ¢í∩╕Å auth for agents: https://vestauth.com
+--- DOMAINS ---
+[
+  '1: Python',
+  '2: Java',
+  '3: SQL',
+  '4: C++',
+  '5: JavaScript',
+  '6: Data Structures',
+  '7: Machine Learning'
+]
+--- QUIZZES BY TOPIC ---
+Topic ID 385 (SQL - Easy): 20 quizzes
+Topic ID 386 (SQL - Medium): 19 quizzes
+Topic ID 387 (SQL - Hard): 18 quizzes
+Topic ID 388 (Python - Easy): 20 quizzes
+Topic ID 389 (Python - Medium): 19 quizzes
+Topic ID 390 (Python - Hard): 19 quizzes
+Topic ID 391 (Java - Easy): 20 quizzes
+Topic ID 392 (Java - Medium): 19 quizzes
+Topic ID 393 (Java - Hard): 18 quizzes
+Topic ID 394 (SQL - Easy): 20 quizzes
+Topic ID 395 (SQL - Medium): 19 quizzes
+Topic ID 396 (SQL - Hard): 18 quizzes
+Topic ID 397 (Python - Easy): 20 quizzes
+Topic ID 398 (Python - Medium): 19 quizzes
+Topic ID 399 (Python - Hard): 19 quizzes
+Topic ID 400 (Java - Easy): 20 quizzes
+Topic ID 401 (Java - Medium): 19 quizzes
+Topic ID 402 (Java - Hard): 18 quizzes
+Topic ID 408 (Technical Interview - JavaScript): 168 quizzes
+Topic ID 409 (Technical Interview - Machine Learning): 150 quizzes
+--- USERS ---
+[
+  { id: 1, name: 'Test Student' },
+  { id: 2, name: 'test' },
+  { id: 3, name: 'tmp' },
+  { id: 4, name: 'tmp' },
+  { id: 5, name: 'suma' },
+  { id: 6, name: 'Suma' },
+  { id: 7, name: 'Mouni' }
+]
+--- RESULTS ---
+[]

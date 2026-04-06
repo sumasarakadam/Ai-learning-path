@@ -1,0 +1,1761 @@
+{
+  "domain": "SQL",
+  "phases": {
+    "easy": [
+      {
+        "question": "What will be the result of the query?",
+        "code": "SELECT COUNT(*) FROM employees WHERE salary > 5000;",
+        "options": {
+          "A": "Total number of employees",
+          "B": "Employees whose salary is greater than 5000",
+          "C": "Employees with salary equal to 5000",
+          "D": "Syntax error"
+        },
+        "correctAnswer": "B",
+        "explanation": "COUNT(*) counts rows that satisfy the WHERE condition. The query returns the number of employees whose salary is greater than 5000."
+      },
+      {
+        "question": "Which SQL clause is executed first when retrieving data?",
+        "options": {
+          "A": "SELECT",
+          "B": "FROM",
+          "C": "WHERE",
+          "D": "ORDER BY"
+        },
+        "correctAnswer": "B",
+        "explanation": "Although SELECT appears first in syntax, SQL logically processes queries starting with the FROM clause to determine the source table."
+      },
+      {
+        "question": "What will be the output of this query?",
+        "code": "SELECT DISTINCT city FROM customers;",
+        "options": {
+          "A": "All cities including duplicates",
+          "B": "Unique cities only",
+          "C": "First city only",
+          "D": "Sorted cities"
+        },
+        "correctAnswer": "B",
+        "explanation": "DISTINCT removes duplicate rows and returns only unique values for the selected column."
+      },
+      {
+        "question": "What does the following query return?",
+        "code": "SELECT 10 + 5 * 2;",
+        "options": {
+          "A": "20",
+          "B": "30",
+          "C": "25",
+          "D": "15"
+        },
+        "correctAnswer": "A",
+        "explanation": "SQL follows operator precedence. Multiplication happens before addition, so 5 * 2 = 10, then 10 + 10 = 20."
+      },
+      {
+        "question": "Which statement retrieves rows where the column value is NULL?",
+        "options": {
+          "A": "WHERE column = NULL",
+          "B": "WHERE column IS NULL",
+          "C": "WHERE column == NULL",
+          "D": "WHERE column LIKE NULL"
+        },
+        "correctAnswer": "B",
+        "explanation": "NULL cannot be compared using = operator. SQL uses IS NULL to check for missing values."
+      },
+
+      {
+        "question": "What will the following query return?",
+        "code": "SELECT LENGTH('DATABASE');",
+        "options": {
+          "A": "7",
+          "B": "8",
+          "C": "9",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "The LENGTH function returns the number of characters in a string. DATABASE has 8 characters."
+      },
+
+      {
+        "question": "What will be the result of this query?",
+        "code": "SELECT ROUND(5.678,1);",
+        "options": {
+          "A": "5.7",
+          "B": "5.6",
+          "C": "6",
+          "D": "5.68"
+        },
+        "correctAnswer": "A",
+        "explanation": "ROUND(value, decimals) rounds the number to the specified decimal places."
+      },
+
+      {
+        "question": "Which SQL clause filters grouped results?",
+        "options": {
+          "A": "WHERE",
+          "B": "HAVING",
+          "C": "ORDER BY",
+          "D": "DISTINCT"
+        },
+        "correctAnswer": "B",
+        "explanation": "HAVING filters aggregated results after GROUP BY."
+      },
+
+      {
+        "question": "What will this query return?",
+        "code": "SELECT MAX(price) FROM products;",
+        "options": {
+          "A": "Average price",
+          "B": "Minimum price",
+          "C": "Highest price",
+          "D": "Sum of prices"
+        },
+        "correctAnswer": "C",
+        "explanation": "MAX returns the largest value in a column."
+      },
+
+      {
+        "question": "What is returned by this query?",
+        "code": "SELECT COUNT(DISTINCT department) FROM employees;",
+        "options": {
+          "A": "Total employees",
+          "B": "Unique department count",
+          "C": "Duplicate departments",
+          "D": "Total salary"
+        },
+        "correctAnswer": "B",
+        "explanation": "COUNT(DISTINCT column) counts unique values."
+      },
+
+      {
+        "question": "What will be the result?",
+        "code": "SELECT 15 % 4;",
+        "options": {
+          "A": "3",
+          "B": "4",
+          "C": "2",
+          "D": "1"
+        },
+        "correctAnswer": "D",
+        "explanation": "The modulus operator returns the remainder after division."
+      },
+
+      {
+        "question": "Which SQL command permanently removes a table?",
+        "options": {
+          "A": "DELETE",
+          "B": "DROP",
+          "C": "TRUNCATE",
+          "D": "REMOVE"
+        },
+        "correctAnswer": "B",
+        "explanation": "DROP removes the table structure and data permanently."
+      },
+
+      {
+        "question": "What does the following query do?",
+        "code": "SELECT * FROM employees ORDER BY salary DESC;",
+        "options": {
+          "A": "Sort salaries ascending",
+          "B": "Sort salaries descending",
+          "C": "Remove duplicates",
+          "D": "Group salaries"
+        },
+        "correctAnswer": "B",
+        "explanation": "DESC sorts values from highest to lowest."
+      },
+
+      {
+        "question": "What will this query return?",
+        "code": "SELECT UPPER('sql');",
+        "options": {
+          "A": "SQL",
+          "B": "sql",
+          "C": "Sql",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "UPPER converts a string to uppercase."
+      },
+
+      {
+        "question": "What does LIMIT 5 mean in SQL?",
+        "options": {
+          "A": "Return first 5 rows",
+          "B": "Skip 5 rows",
+          "C": "Return last 5 rows",
+          "D": "Return 10 rows"
+        },
+        "correctAnswer": "A",
+        "explanation": "LIMIT restricts the number of rows returned by the query."
+      },
+      
+    {
+      "question": "What will the following query return?",
+      "code": "SELECT LOWER('DATABASE');",
+      "options": {
+        "A": "database",
+        "B": "DATABASE",
+        "C": "DataBase",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "LOWER converts all characters in the string to lowercase."
+    },
+    {
+      "question": "What will be the result of the query?",
+      "code": "SELECT CEILING(4.2);",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "4.2",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "CEILING returns the smallest integer greater than or equal to the given number."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "SELECT FLOOR(4.9);",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "4.9",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "FLOOR returns the largest integer less than or equal to the given value."
+    },
+    {
+      "question": "Which query retrieves rows where the column value starts with 'A'?",
+      "options": {
+        "A": "WHERE name LIKE 'A%'",
+        "B": "WHERE name LIKE '%A'",
+        "C": "WHERE name LIKE '%A%'",
+        "D": "WHERE name = 'A'"
+      },
+      "correctAnswer": "A",
+      "explanation": "LIKE 'A%' finds values starting with A. % represents any sequence of characters."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "SELECT POWER(2,3);",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "9",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "POWER(base, exponent) calculates the base raised to the given power."
+    },
+    {
+      "question": "Which SQL clause removes duplicate rows from the final result set?",
+      "options": {
+        "A": "GROUP BY",
+        "B": "DISTINCT",
+        "C": "ORDER BY",
+        "D": "HAVING"
+      },
+      "correctAnswer": "B",
+      "explanation": "DISTINCT ensures that duplicate rows are eliminated in query results."
+    },
+    {
+      "question": "What will be returned?",
+      "code": "SELECT COALESCE(NULL, NULL, 5, 10);",
+      "options": {
+        "A": "NULL",
+        "B": "5",
+        "C": "10",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "COALESCE returns the first non-NULL value from the list."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT CURRENT_DATE;",
+      "options": {
+        "A": "Current date",
+        "B": "Current time",
+        "C": "Current timestamp",
+        "D": "System timezone"
+      },
+      "correctAnswer": "A",
+      "explanation": "CURRENT_DATE returns the system date from the database server."
+    },
+    {
+      "question": "What does this query return?",
+      "code": "SELECT CHAR_LENGTH('SQL');",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "CHAR_LENGTH returns the number of characters in a string."
+    },
+    {
+      "question": "Which query retrieves rows between two numeric values?",
+      "options": {
+        "A": "WHERE value BETWEEN 10 AND 20",
+        "B": "WHERE value IN (10,20)",
+        "C": "WHERE value = 10 AND 20",
+        "D": "WHERE value RANGE 10 TO 20"
+      },
+      "correctAnswer": "A",
+      "explanation": "BETWEEN filters rows where the value falls within the specified inclusive range."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "SELECT REVERSE('SQL');",
+      "options": {
+        "A": "SQL",
+        "B": "LQS",
+        "C": "LQS",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "REVERSE returns the string with characters in reverse order."
+    },
+    {
+      "question": "What does the following query do?",
+      "code": "SELECT * FROM employees LIMIT 10 OFFSET 5;",
+      "options": {
+        "A": "Returns first 10 rows",
+        "B": "Returns rows 6-15",
+        "C": "Returns rows 1-5",
+        "D": "Returns rows 10-15"
+      },
+      "correctAnswer": "B",
+      "explanation": "OFFSET skips the first rows. LIMIT 10 OFFSET 5 returns rows starting from position 6."
+    },
+    {
+      "question": "What will this query return?",
+      "code": "SELECT MOD(9,4);",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correctAnswer": "A",
+      "explanation": "MOD returns the remainder after division. 9 divided by 4 leaves remainder 1."
+    },
+    {
+      "question": "Which clause determines the order of grouped results?",
+      "options": {
+        "A": "HAVING",
+        "B": "GROUP BY",
+        "C": "ORDER BY",
+        "D": "DISTINCT"
+      },
+      "correctAnswer": "C",
+      "explanation": "ORDER BY determines the sorting order of the result set."
+    },
+    {
+      "question": "What will be returned?",
+      "code": "SELECT CONCAT('Data','Base');",
+      "options": {
+        "A": "Data Base",
+        "B": "Database",
+        "C": "DataBase",
+        "D": "Error"
+      },
+      "correctAnswer": "C",
+      "explanation": "CONCAT joins strings together without adding spaces."
+    },
+    {
+      "question": "What does this query return?",
+      "code": "SELECT NOW();",
+      "options": {
+        "A": "Current timestamp",
+        "B": "Current date",
+        "C": "Current time only",
+        "D": "System timezone"
+      },
+      "correctAnswer": "A",
+      "explanation": "NOW returns the current date and time from the database server."
+    },
+    {
+      "question": "What will this query return?",
+      "code": "SELECT TRIM('  SQL  ');",
+      "options": {
+        "A": "SQL",
+        "B": " SQL ",
+        "C": "SQL  ",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "TRIM removes leading and trailing spaces."
+    },
+    {
+      "question": "Which keyword combines results of two queries and removes duplicates?",
+      "options": {
+        "A": "JOIN",
+        "B": "UNION",
+        "C": "INTERSECT",
+        "D": "MERGE"
+      },
+      "correctAnswer": "B",
+      "explanation": "UNION combines results from multiple queries and removes duplicate rows."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT ASCII('A');",
+      "options": {
+        "A": "64",
+        "B": "65",
+        "C": "66",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "ASCII returns the ASCII numeric value of the character."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT SIGN(-15);",
+      "options": {
+        "A": "-1",
+        "B": "1",
+        "C": "0",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "SIGN returns -1 for negative numbers, 1 for positive numbers, and 0 for zero."
+    },
+    {
+      "question": "Which statement renames a column in query output?",
+      "options": {
+        "A": "AS",
+        "B": "ALIAS",
+        "C": "RENAME",
+        "D": "CHANGE"
+      },
+      "correctAnswer": "A",
+      "explanation": "AS creates an alias for a column in query results."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "SELECT PI();",
+      "options": {
+        "A": "3.14",
+        "B": "3.141592653589793",
+        "C": "22/7",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "PI returns the mathematical constant π with high precision."
+    },
+    {
+      "question": "Which clause allows filtering rows before aggregation?",
+      "options": {
+        "A": "WHERE",
+        "B": "HAVING",
+        "C": "GROUP BY",
+        "D": "ORDER BY"
+      },
+      "correctAnswer": "A",
+      "explanation": "WHERE filters rows before grouping occurs."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT RANDOM();",
+      "options": {
+        "A": "Random number",
+        "B": "Random row",
+        "C": "Random column",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "RANDOM generates a random numeric value."
+    },
+    {
+      "question": "Which SQL keyword is used to assign default values to columns?",
+      "options": {
+        "A": "DEFAULT",
+        "B": "AUTO",
+        "C": "INITIAL",
+        "D": "VALUE"
+      },
+      "correctAnswer": "A",
+      "explanation": "DEFAULT assigns a predefined value when no value is specified."
+    },
+    {
+      "question": "What will the following query return?",
+      "code": "SELECT GREATEST(3,7,5);",
+      "options": {
+        "A": "3",
+        "B": "7",
+        "C": "5",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "GREATEST returns the largest value among the arguments."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT LEAST(3,7,5);",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "LEAST returns the smallest value among the arguments."
+    },
+    {
+      "question": "Which SQL function converts a string to numeric value?",
+      "options": {
+        "A": "CAST",
+        "B": "CONVERT",
+        "C": "PARSE",
+        "D": "TYPE"
+      },
+      "correctAnswer": "A",
+      "explanation": "CAST converts data types explicitly."
+    },
+    {
+      "question": "What will be the result?",
+      "code": "SELECT LENGTH(TRIM(' SQL '));",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "TRIM removes spaces first, leaving 'SQL' which has length 3."
+    },
+    
+  {
+    "question": "What will be the output of the following query?",
+    "code": "SELECT INSTR('DATABASE','BASE');",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "3",
+      "D": "0"
+    },
+    "correctAnswer": "A",
+    "explanation": "INSTR returns the position of the first occurrence of a substring within a string. In 'DATABASE', the substring 'BASE' starts at position 4."
+  },
+  {
+    "question": "Which SQL operator checks whether a value exists in a list of values?",
+    "options": {
+      "A": "BETWEEN",
+      "B": "LIKE",
+      "C": "IN",
+      "D": "EXISTS"
+    },
+    "correctAnswer": "C",
+    "explanation": "The IN operator checks if a value matches any value in a given list such as WHERE id IN (1,2,3)."
+  },
+  {
+    "question": "What will be returned by the following query?",
+    "code": "SELECT SUBSTRING('DATABASE',5,4);",
+    "options": {
+      "A": "BASE",
+      "B": "DATA",
+      "C": "ABAS",
+      "D": "ASE"
+    },
+    "correctAnswer": "A",
+    "explanation": "SUBSTRING(string,start,length) extracts characters from the specified position. Starting at position 5 with length 4 from 'DATABASE' returns 'BASE'."
+  },
+  {
+    "question": "Which SQL constraint ensures that a column cannot contain NULL values?",
+    "options": {
+      "A": "UNIQUE",
+      "B": "NOT NULL",
+      "C": "PRIMARY KEY",
+      "D": "FOREIGN KEY"
+    },
+    "correctAnswer": "B",
+    "explanation": "The NOT NULL constraint ensures that a column must always contain a value and cannot store NULL."
+  },
+  {
+    "question": "What will be the output of the query?",
+    "code": "SELECT LEFT('DATABASE',4);",
+    "options": {
+      "A": "DATA",
+      "B": "BASE",
+      "C": "DATAB",
+      "D": "ATAB"
+    },
+    "correctAnswer": "A",
+    "explanation": "LEFT(string,n) returns the first n characters from the string. The first 4 characters of 'DATABASE' are 'DATA'."
+  }
+],
+
+  "medium": [
+    {
+      "question": "What will the following query return?",
+      "code": "SELECT COUNT(*) FROM employees GROUP BY department;",
+      "options": {
+        "A": "Total employees",
+        "B": "Number of employees in each department",
+        "C": "Unique departments",
+        "D": "Employees ordered by department"
+      },
+      "correctAnswer": "B",
+      "explanation": "GROUP BY groups rows with the same department value, and COUNT(*) counts rows within each group."
+    },
+    {
+      "question": "Which JOIN returns only matching rows from both tables?",
+      "options": {
+        "A": "LEFT JOIN",
+        "B": "RIGHT JOIN",
+        "C": "INNER JOIN",
+        "D": "FULL JOIN"
+      },
+      "correctAnswer": "C",
+      "explanation": "INNER JOIN returns only rows that have matching values in both joined tables."
+    },
+    {
+      "question": "What will the following query return?",
+      "code": "SELECT name FROM employees WHERE salary = (SELECT MAX(salary) FROM employees);",
+      "options": {
+        "A": "Employee with highest salary",
+        "B": "Employee with lowest salary",
+        "C": "All employees",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "The subquery finds the maximum salary and the outer query retrieves the employee(s) who have that salary."
+    },
+    {
+      "question": "What is the result of this query?",
+      "code": "SELECT department, AVG(salary) FROM employees GROUP BY department HAVING AVG(salary) > 5000;",
+      "options": {
+        "A": "Departments with average salary above 5000",
+        "B": "Employees with salary above 5000",
+        "C": "Total salary of departments",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "HAVING filters grouped results after aggregation. Only groups with average salary above 5000 are returned."
+    },
+    {
+      "question": "What will this query return?",
+      "code": "SELECT * FROM employees ORDER BY salary DESC LIMIT 1;",
+      "options": {
+        "A": "Employee with highest salary",
+        "B": "Employee with lowest salary",
+        "C": "Random employee",
+        "D": "All employees"
+      },
+      "correctAnswer": "A",
+      "explanation": "Sorting salaries in descending order places the highest salary first, and LIMIT 1 returns that row."
+    },
+
+    {
+      "question": "Which clause is used to filter rows before grouping occurs?",
+      "options": {
+        "A": "HAVING",
+        "B": "WHERE",
+        "C": "GROUP BY",
+        "D": "ORDER BY"
+      },
+      "correctAnswer": "B",
+      "explanation": "WHERE filters rows before grouping, while HAVING filters after aggregation."
+    },
+
+    {
+      "question": "What will the following query return?",
+      "code": "SELECT department, COUNT(*) FROM employees GROUP BY department ORDER BY COUNT(*) DESC;",
+      "options": {
+        "A": "Departments sorted by number of employees",
+        "B": "Employees sorted by department",
+        "C": "Departments with salary",
+        "D": "Random departments"
+      },
+      "correctAnswer": "A",
+      "explanation": "COUNT(*) counts employees per department and ORDER BY sorts departments by the count."
+    },
+
+    {
+      "question": "Which SQL feature allows defining a temporary result set that can be referenced within a query?",
+      "options": {
+        "A": "Index",
+        "B": "View",
+        "C": "CTE",
+        "D": "Trigger"
+      },
+      "correctAnswer": "C",
+      "explanation": "CTE (Common Table Expression) creates a temporary named result set used within the query."
+    },
+
+    {
+      "question": "What will the query return?",
+      "code": "SELECT department, MAX(salary) FROM employees GROUP BY department;",
+      "options": {
+        "A": "Maximum salary in each department",
+        "B": "Maximum salary overall",
+        "C": "Total salary",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "MAX(salary) with GROUP BY department calculates the highest salary within each department."
+    },
+
+    {
+      "question": "Which SQL function assigns a sequential rank to rows within a partition?",
+      "options": {
+        "A": "ROW_NUMBER()",
+        "B": "COUNT()",
+        "C": "SUM()",
+        "D": "DISTINCT"
+      },
+      "correctAnswer": "A",
+      "explanation": "ROW_NUMBER() assigns a unique sequential number to rows within a window partition."
+    },
+
+    {
+      "question": "What will the query return?",
+      "code": "SELECT name FROM employees WHERE department_id IN (SELECT id FROM departments WHERE location='NY');",
+      "options": {
+        "A": "Employees working in NY departments",
+        "B": "Employees with highest salary",
+        "C": "Employees with lowest salary",
+        "D": "All employees"
+      },
+      "correctAnswer": "A",
+      "explanation": "The subquery finds department IDs located in NY and the outer query retrieves employees belonging to those departments."
+    },
+
+    {
+      "question": "Which join returns all rows from the left table and matching rows from the right table?",
+      "options": {
+        "A": "INNER JOIN",
+        "B": "LEFT JOIN",
+        "C": "RIGHT JOIN",
+        "D": "CROSS JOIN"
+      },
+      "correctAnswer": "B",
+      "explanation": "LEFT JOIN returns all rows from the left table and matching rows from the right table. Non-matching rows get NULL values."
+    },
+
+    {
+      "question": "What does the CROSS JOIN operation produce?",
+      "options": {
+        "A": "Cartesian product of tables",
+        "B": "Intersection of tables",
+        "C": "Union of tables",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "CROSS JOIN returns every possible combination of rows between two tables."
+    },
+
+    {
+      "question": "Which query retrieves duplicate rows from a table?",
+      "options": {
+        "A": "GROUP BY column HAVING COUNT(*) > 1",
+        "B": "SELECT DISTINCT column",
+        "C": "ORDER BY column",
+        "D": "WHERE column IS NULL"
+      },
+      "correctAnswer": "A",
+      "explanation": "Grouping by a column and filtering with COUNT(*) > 1 identifies duplicate values."
+    },
+
+    {
+      "question": "What does the EXISTS operator check?",
+      "options": {
+        "A": "If subquery returns any rows",
+        "B": "If table exists",
+        "C": "If column exists",
+        "D": "If index exists"
+      },
+      "correctAnswer": "A",
+      "explanation": "EXISTS returns TRUE if the subquery returns at least one row."
+    },
+
+    {
+      "question": "Which statement creates a virtual table based on a query?",
+      "options": {
+        "A": "VIEW",
+        "B": "INDEX",
+        "C": "TRIGGER",
+        "D": "FUNCTION"
+      },
+      "correctAnswer": "A",
+      "explanation": "A view is a virtual table defined by a SQL query."
+    },
+
+    {
+      "question": "What will the following query return?",
+      "code": "SELECT department, SUM(salary) FROM employees GROUP BY department;",
+      "options": {
+        "A": "Total salary per department",
+        "B": "Average salary",
+        "C": "Highest salary",
+        "D": "Employees list"
+      },
+      "correctAnswer": "A",
+      "explanation": "SUM aggregates salaries within each department group."
+    },
+
+    {
+      "question": "Which constraint ensures values in a column are unique?",
+      "options": {
+        "A": "PRIMARY KEY",
+        "B": "UNIQUE",
+        "C": "CHECK",
+        "D": "DEFAULT"
+      },
+      "correctAnswer": "B",
+      "explanation": "UNIQUE ensures no duplicate values exist in the column."
+    },
+
+    {
+      "question": "What will the following query return?",
+      "code": "SELECT department, COUNT(*) FROM employees GROUP BY department HAVING COUNT(*) > 5;",
+      "options": {
+        "A": "Departments with more than 5 employees",
+        "B": "Employees with salary above 5",
+        "C": "All departments",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "HAVING filters groups after aggregation. Only departments with more than 5 employees are returned."
+    },
+
+    {
+      "question": "Which SQL keyword removes duplicate rows when combining results?",
+      "options": {
+        "A": "UNION",
+        "B": "JOIN",
+        "C": "MERGE",
+        "D": "COMBINE"
+      },
+      "correctAnswer": "A",
+      "explanation": "UNION combines results and removes duplicates automatically."
+    },
+
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT COUNT(*) OVER() FROM employees;",
+      "options": {
+        "A": "Total row count repeated for each row",
+        "B": "Total employees once",
+        "C": "Average employees",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Window function COUNT(*) OVER() calculates the total rows but returns it for each row."
+    },
+
+    {
+      "question": "Which SQL object improves query performance by speeding up data retrieval?",
+      "options": {
+        "A": "View",
+        "B": "Index",
+        "C": "Trigger",
+        "D": "Constraint"
+      },
+      "correctAnswer": "B",
+      "explanation": "Indexes improve query performance by allowing faster search operations."
+    },
+
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT department, RANK() OVER(ORDER BY salary DESC) FROM employees;",
+      "options": {
+        "A": "Ranking employees by salary",
+        "B": "Average salary",
+        "C": "Grouped salaries",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "RANK assigns ranking based on salary order."
+    },
+
+    {
+      "question": "Which SQL keyword ensures transaction completion?",
+      "options": {
+        "A": "COMMIT",
+        "B": "ROLLBACK",
+        "C": "SAVEPOINT",
+        "D": "BEGIN"
+      },
+      "correctAnswer": "A",
+      "explanation": "COMMIT permanently saves transaction changes."
+    },
+
+    {
+      "question": "Which query returns rows present in both queries?",
+      "options": {
+        "A": "INTERSECT",
+        "B": "UNION",
+        "C": "JOIN",
+        "D": "EXISTS"
+      },
+      "correctAnswer": "A",
+      "explanation": "INTERSECT returns rows common to both result sets."
+    },
+    {
+      "question": "What will the following query return?",
+      "code": "SELECT department, ROW_NUMBER() OVER (PARTITION BY department ORDER BY salary DESC) FROM employees;",
+      "options": {
+        "A": "Ranking employees within each department",
+        "B": "Ranking departments by salary",
+        "C": "Counting employees",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "ROW_NUMBER() assigns a sequential number to rows within each department partition ordered by salary."
+    },
+    {
+      "question": "Which SQL clause is used to remove duplicate rows when combining results but keeps duplicates removed automatically?",
+      "options": {
+        "A": "UNION",
+        "B": "UNION ALL",
+        "C": "JOIN",
+        "D": "MERGE"
+      },
+      "correctAnswer": "A",
+      "explanation": "UNION merges results and automatically removes duplicate rows."
+    },
+    {
+      "question": "What will the following query return?",
+      "code": "SELECT name FROM employees WHERE salary > ALL (SELECT salary FROM employees WHERE department='HR');",
+      "options": {
+        "A": "Employees with salary higher than every HR employee",
+        "B": "Employees with salary equal to HR salary",
+        "C": "HR employees",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "The ALL operator ensures the comparison is true for every value returned by the subquery."
+    },
+    {
+      "question": "Which JOIN returns rows when there is a match in either table?",
+      "options": {
+        "A": "LEFT JOIN",
+        "B": "RIGHT JOIN",
+        "C": "FULL OUTER JOIN",
+        "D": "INNER JOIN"
+      },
+      "correctAnswer": "C",
+      "explanation": "FULL OUTER JOIN returns rows when there is a match in either left or right table."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT department, COUNT(*) OVER(PARTITION BY department) FROM employees;",
+      "options": {
+        "A": "Employee count per department shown for each row",
+        "B": "Total employees",
+        "C": "Average salary",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "COUNT OVER(PARTITION BY) calculates the count within each department window."
+    },
+    {
+      "question": "Which SQL operation finds rows present in the first query but not in the second?",
+      "options": {
+        "A": "EXCEPT",
+        "B": "UNION",
+        "C": "INTERSECT",
+        "D": "JOIN"
+      },
+      "correctAnswer": "A",
+      "explanation": "EXCEPT returns rows from the first query that are not present in the second."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT department, SUM(salary) OVER() FROM employees;",
+      "options": {
+        "A": "Total salary repeated for each row",
+        "B": "Department salary",
+        "C": "Average salary",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "SUM OVER() calculates the total sum of the column across all rows."
+    },
+    {
+      "question": "Which SQL keyword ensures that a column value references a valid value in another table?",
+      "options": {
+        "A": "FOREIGN KEY",
+        "B": "PRIMARY KEY",
+        "C": "CHECK",
+        "D": "DEFAULT"
+      },
+      "correctAnswer": "A",
+      "explanation": "A FOREIGN KEY constraint enforces referential integrity between tables."
+    },
+    {
+      "question": "What will the query return?",
+      "code": "SELECT department FROM employees GROUP BY department HAVING COUNT(*) = 1;",
+      "options": {
+        "A": "Departments with only one employee",
+        "B": "Departments with many employees",
+        "C": "All departments",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "HAVING COUNT(*) = 1 filters groups with exactly one employee."
+    },
+    {
+      "question": "Which SQL object automatically executes when a specified database event occurs?",
+      "options": {
+        "A": "Trigger",
+        "B": "Index",
+        "C": "View",
+        "D": "Constraint"
+      },
+      "correctAnswer": "A",
+      "explanation": "Triggers run automatically when INSERT, UPDATE, or DELETE events occur."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT salary - LAG(salary) OVER(ORDER BY salary) FROM employees;",
+      "options": {
+        "A": "Difference between current and previous salary",
+        "B": "Average salary",
+        "C": "Highest salary",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "LAG accesses data from the previous row within the ordered window."
+    },
+    {
+      "question": "Which SQL feature allows creating reusable stored logic in the database?",
+      "options": {
+        "A": "Stored Procedure",
+        "B": "Index",
+        "C": "View",
+        "D": "Join"
+      },
+      "correctAnswer": "A",
+      "explanation": "Stored procedures encapsulate SQL logic that can be executed repeatedly."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT department, DENSE_RANK() OVER(ORDER BY AVG(salary) DESC) FROM employees GROUP BY department;",
+      "options": {
+        "A": "Ranking departments by average salary",
+        "B": "Employee ranking",
+        "C": "Total salaries",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "DENSE_RANK ranks departments based on their average salary."
+    },
+    {
+      "question": "Which SQL clause prevents returning duplicate rows when selecting multiple columns?",
+      "options": {
+        "A": "DISTINCT",
+        "B": "UNION",
+        "C": "GROUP BY",
+        "D": "HAVING"
+      },
+      "correctAnswer": "A",
+      "explanation": "DISTINCT removes duplicate rows from the result set."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT * FROM employees WHERE EXISTS (SELECT 1 FROM departments WHERE departments.id = employees.department_id);",
+      "options": {
+        "A": "Employees whose department exists",
+        "B": "Employees without department",
+        "C": "All departments",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "EXISTS checks whether the correlated subquery returns any row."
+    },
+    {
+      "question": "Which SQL function returns the next row value in a window partition?",
+      "options": {
+        "A": "LEAD()",
+        "B": "LAG()",
+        "C": "FIRST_VALUE()",
+        "D": "LAST_VALUE()"
+      },
+      "correctAnswer": "A",
+      "explanation": "LEAD retrieves the value from the next row in the window."
+    },
+    {
+      "question": "Which SQL keyword creates a temporary result set within a query?",
+      "options": {
+        "A": "WITH",
+        "B": "TEMP",
+        "C": "VIEW",
+        "D": "INDEX"
+      },
+      "correctAnswer": "A",
+      "explanation": "WITH defines a Common Table Expression used inside a query."
+    },
+    {
+      "question": "Which SQL clause ensures rows are returned only when a condition on aggregated values is satisfied?",
+      "options": {
+        "A": "HAVING",
+        "B": "WHERE",
+        "C": "ORDER BY",
+        "D": "LIMIT"
+      },
+      "correctAnswer": "A",
+      "explanation": "HAVING applies conditions to aggregated results."
+    },
+    {
+      "question": "Which SQL function returns the first value within a window frame?",
+      "options": {
+        "A": "FIRST_VALUE()",
+        "B": "LAST_VALUE()",
+        "C": "ROW_NUMBER()",
+        "D": "COUNT()"
+      },
+      "correctAnswer": "A",
+      "explanation": "FIRST_VALUE returns the first value within the window partition."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT salary FROM employees ORDER BY salary LIMIT 1 OFFSET 1;",
+      "options": {
+        "A": "Second lowest salary",
+        "B": "Highest salary",
+        "C": "Average salary",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "OFFSET 1 skips the first row after sorting."
+    },
+    {
+      "question": "Which SQL command reverts changes made during a transaction?",
+      "options": {
+        "A": "ROLLBACK",
+        "B": "COMMIT",
+        "C": "SAVEPOINT",
+        "D": "END"
+      },
+      "correctAnswer": "A",
+      "explanation": "ROLLBACK undoes changes made during the current transaction."
+    },
+    {
+      "question": "Which SQL concept organizes tables to reduce redundancy?",
+      "options": {
+        "A": "Normalization",
+        "B": "Indexing",
+        "C": "Partitioning",
+        "D": "Denormalization"
+      },
+      "correctAnswer": "A",
+      "explanation": "Normalization reduces redundancy and improves data integrity."
+    },
+    {
+      "question": "Which SQL feature stores precomputed query results for faster access?",
+      "options": {
+        "A": "Materialized View",
+        "B": "Trigger",
+        "C": "Procedure",
+        "D": "Constraint"
+      },
+      "correctAnswer": "A",
+      "explanation": "Materialized views store the result of a query physically."
+    },
+    {
+      "question": "Which SQL technique splits large tables into smaller pieces for performance?",
+      "options": {
+        "A": "Partitioning",
+        "B": "Grouping",
+        "C": "Joining",
+        "D": "Union"
+      },
+      "correctAnswer": "A",
+      "explanation": "Partitioning divides large tables into smaller logical pieces."
+    },
+    {
+      "question": "Which SQL property ensures transactions occur completely or not at all?",
+      "options": {
+        "A": "Atomicity",
+        "B": "Consistency",
+        "C": "Isolation",
+        "D": "Durability"
+      },
+      "correctAnswer": "A",
+      "explanation": "Atomicity guarantees that transactions are fully completed or rolled back."
+    }
+  ],
+  
+  "hard": [
+    {
+      "question": "What will the following query return?",
+      "code": "WITH RECURSIVE nums(n) AS (SELECT 1 UNION ALL SELECT n+1 FROM nums WHERE n < 3) SELECT * FROM nums;",
+      "options": {
+        "A": "1,2,3",
+        "B": "1,2,3,4",
+        "C": "1",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "The recursive CTE starts with 1 and keeps adding 1 while n < 3. So the result is 1,2,3."
+    },
+    {
+      "question": "Which indexing strategy is best for queries filtering on multiple columns together?",
+      "options": {
+        "A": "Single-column index",
+        "B": "Composite index",
+        "C": "Hash index",
+        "D": "Clustered index"
+      },
+      "correctAnswer": "B",
+      "explanation": "A composite index includes multiple columns and helps queries filtering on those columns together."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT salary, SUM(salary) OVER (ORDER BY salary ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) FROM employees;",
+      "options": {
+        "A": "Running total of salaries",
+        "B": "Total salary",
+        "C": "Average salary",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "The window frame calculates cumulative salary from the beginning up to the current row."
+    },
+    {
+      "question": "Which ACID property ensures that a transaction remains permanent after commit even if a system crash occurs?",
+      "options": {
+        "A": "Atomicity",
+        "B": "Durability",
+        "C": "Isolation",
+        "D": "Consistency"
+      },
+      "correctAnswer": "B",
+      "explanation": "Durability ensures committed transactions are permanently stored."
+    },
+    {
+      "question": "What does this query return?",
+      "code": "SELECT department, NTILE(4) OVER (ORDER BY salary DESC) FROM employees;",
+      "options": {
+        "A": "Employees divided into 4 salary groups",
+        "B": "Top 4 employees",
+        "C": "Average salary",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "NTILE divides rows into equal-sized groups."
+    },
+    {
+      "question": "Which isolation level prevents dirty reads?",
+      "options": {
+        "A": "READ UNCOMMITTED",
+        "B": "READ COMMITTED",
+        "C": "REPEATABLE READ",
+        "D": "SERIALIZABLE"
+      },
+      "correctAnswer": "B",
+      "explanation": "READ COMMITTED ensures transactions only see committed data."
+    },
+    {
+      "question": "Which SQL optimization technique stores frequently accessed query results physically?",
+      "options": {
+        "A": "Materialized View",
+        "B": "Temporary Table",
+        "C": "Stored Procedure",
+        "D": "Trigger"
+      },
+      "correctAnswer": "A",
+      "explanation": "Materialized views store query results to improve performance."
+    },
+    {
+      "question": "What will the query return?",
+      "code": "SELECT employee_id FROM employees EXCEPT SELECT employee_id FROM managers;",
+      "options": {
+        "A": "Employees who are not managers",
+        "B": "Managers only",
+        "C": "All employees",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "EXCEPT returns rows from the first query not present in the second."
+    },
+    {
+      "question": "Which indexing type is best suited for equality lookups in large datasets?",
+      "options": {
+        "A": "B-Tree index",
+        "B": "Hash index",
+        "C": "Bitmap index",
+        "D": "Clustered index"
+      },
+      "correctAnswer": "B",
+      "explanation": "Hash indexes are optimized for equality comparisons."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT department, FIRST_VALUE(salary) OVER(PARTITION BY department ORDER BY salary DESC) FROM employees;",
+      "options": {
+        "A": "Highest salary in each department",
+        "B": "Lowest salary",
+        "C": "Average salary",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "FIRST_VALUE returns the first row within the ordered partition."
+    },
+
+    {
+      "question": "Which SQL feature allows executing logic automatically after table modifications?",
+      "options": {
+        "A": "Trigger",
+        "B": "View",
+        "C": "Index",
+        "D": "Procedure"
+      },
+      "correctAnswer": "A",
+      "explanation": "Triggers run automatically when INSERT, UPDATE, or DELETE events occur."
+    },
+
+    {
+      "question": "Which join algorithm is most efficient for large sorted datasets?",
+      "options": {
+        "A": "Nested Loop Join",
+        "B": "Merge Join",
+        "C": "Hash Join",
+        "D": "Cross Join"
+      },
+      "correctAnswer": "B",
+      "explanation": "Merge Join efficiently joins sorted datasets."
+    },
+
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT COUNT(*) FILTER (WHERE salary > 5000) FROM employees;",
+      "options": {
+        "A": "Employees with salary > 5000",
+        "B": "Total employees",
+        "C": "Average salary",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "FILTER allows conditional aggregation."
+    },
+
+    {
+      "question": "Which database design rule removes partial dependency in tables?",
+      "options": {
+        "A": "First Normal Form",
+        "B": "Second Normal Form",
+        "C": "Third Normal Form",
+        "D": "Boyce-Codd Normal Form"
+      },
+      "correctAnswer": "B",
+      "explanation": "Second Normal Form removes partial dependency."
+    },
+
+    {
+      "question": "Which SQL clause defines a window frame for analytic functions?",
+      "options": {
+        "A": "OVER",
+        "B": "GROUP BY",
+        "C": "PARTITION",
+        "D": "WINDOW"
+      },
+      "correctAnswer": "A",
+      "explanation": "OVER defines window functions including partitioning and ordering."
+    },
+
+    {
+      "question": "Which transaction command creates a checkpoint inside a transaction?",
+      "options": {
+        "A": "COMMIT",
+        "B": "SAVEPOINT",
+        "C": "ROLLBACK",
+        "D": "BEGIN"
+      },
+      "correctAnswer": "B",
+      "explanation": "SAVEPOINT marks a point to which transactions can roll back."
+    },
+
+    {
+      "question": "Which SQL query pattern causes the 'N+1 query problem'?",
+      "options": {
+        "A": "Nested queries in loops",
+        "B": "Joins",
+        "C": "Aggregation",
+        "D": "Union queries"
+      },
+      "correctAnswer": "A",
+      "explanation": "Running queries inside loops leads to N+1 queries."
+    },
+
+    {
+      "question": "Which SQL technique physically organizes table rows according to index order?",
+      "options": {
+        "A": "Clustered Index",
+        "B": "Non-clustered Index",
+        "C": "Bitmap Index",
+        "D": "Hash Index"
+      },
+      "correctAnswer": "A",
+      "explanation": "Clustered indexes store data rows in index order."
+    },
+
+    {
+      "question": "Which SQL feature helps analyze query execution performance?",
+      "options": {
+        "A": "EXPLAIN",
+        "B": "DESCRIBE",
+        "C": "SHOW",
+        "D": "TRACE"
+      },
+      "correctAnswer": "A",
+      "explanation": "EXPLAIN shows the execution plan of queries."
+    },
+
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT salary FROM employees ORDER BY salary DESC FETCH FIRST 3 ROWS ONLY;",
+      "options": {
+        "A": "Top 3 highest salaries",
+        "B": "Lowest salaries",
+        "C": "Random salaries",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "FETCH FIRST limits rows after sorting."
+    },
+
+    {
+      "question": "Which SQL function returns percentile rank within a window?",
+      "options": {
+        "A": "PERCENT_RANK()",
+        "B": "ROW_NUMBER()",
+        "C": "RANK()",
+        "D": "DENSE_RANK()"
+      },
+      "correctAnswer": "A",
+      "explanation": "PERCENT_RANK computes relative ranking."
+    },
+
+    {
+      "question": "Which normalization level eliminates transitive dependencies?",
+      "options": {
+        "A": "1NF",
+        "B": "2NF",
+        "C": "3NF",
+        "D": "BCNF"
+      },
+      "correctAnswer": "C",
+      "explanation": "Third Normal Form removes transitive dependencies."
+    },
+
+    {
+      "question": "Which SQL structure stores query execution logic with parameters?",
+      "options": {
+        "A": "Stored Procedure",
+        "B": "View",
+        "C": "Trigger",
+        "D": "Index"
+      },
+      "correctAnswer": "A",
+      "explanation": "Stored procedures store executable SQL logic."
+    },
+
+    {
+      "question": "Which query pattern improves performance by avoiding repeated subquery evaluation?",
+      "options": {
+        "A": "Using CTE",
+        "B": "Using DISTINCT",
+        "C": "Using ORDER BY",
+        "D": "Using LIMIT"
+      },
+      "correctAnswer": "A",
+      "explanation": "CTEs allow reusable intermediate results."
+    },
+
+    {
+      "question": "Which SQL partitioning strategy divides data based on value ranges?",
+      "options": {
+        "A": "Range partitioning",
+        "B": "Hash partitioning",
+        "C": "List partitioning",
+        "D": "Round-robin partitioning"
+      },
+      "correctAnswer": "A",
+      "explanation": "Range partitioning divides data based on numeric or date ranges."
+    },
+    {
+      "question": "Which situation most commonly causes a database deadlock?",
+      "options": {
+        "A": "Two transactions waiting for each other’s locks",
+        "B": "Multiple indexes on a table",
+        "C": "Large table scans",
+        "D": "Using GROUP BY"
+      },
+      "correctAnswer": "A",
+      "explanation": "Deadlocks occur when two or more transactions wait for each other to release locks, creating a circular dependency."
+    },
+    {
+      "question": "Which isolation level prevents non-repeatable reads?",
+      "options": {
+        "A": "READ COMMITTED",
+        "B": "REPEATABLE READ",
+        "C": "READ UNCOMMITTED",
+        "D": "AUTOCOMMIT"
+      },
+      "correctAnswer": "B",
+      "explanation": "REPEATABLE READ ensures rows read during a transaction cannot change before the transaction completes."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT COUNT(*) OVER() FROM employees LIMIT 1;",
+      "options": {
+        "A": "Total number of employees",
+        "B": "Employee salary",
+        "C": "Average salary",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "COUNT(*) OVER() computes the total row count as a window function and repeats it for each row."
+    },
+    {
+      "question": "Which indexing technique stores multiple values for the same key efficiently?",
+      "options": {
+        "A": "Bitmap index",
+        "B": "Clustered index",
+        "C": "Unique index",
+        "D": "Primary index"
+      },
+      "correctAnswer": "A",
+      "explanation": "Bitmap indexes represent multiple values compactly and work well for low-cardinality columns."
+    },
+    {
+      "question": "Which SQL clause is typically used to analyze query execution performance?",
+      "options": {
+        "A": "EXPLAIN ANALYZE",
+        "B": "DESCRIBE",
+        "C": "SHOW TABLES",
+        "D": "TRACE"
+      },
+      "correctAnswer": "A",
+      "explanation": "EXPLAIN ANALYZE shows how a query is executed and measures its performance."
+    },
+    {
+      "question": "Which normalization rule ensures every determinant is a candidate key?",
+      "options": {
+        "A": "Second Normal Form",
+        "B": "Third Normal Form",
+        "C": "Boyce-Codd Normal Form",
+        "D": "First Normal Form"
+      },
+      "correctAnswer": "C",
+      "explanation": "BCNF requires every determinant in the table to be a candidate key."
+    },
+    {
+      "question": "What does the following query return?",
+      "code": "SELECT salary FROM employees ORDER BY salary DESC OFFSET 2 FETCH NEXT 1 ROW ONLY;",
+      "options": {
+        "A": "Third highest salary",
+        "B": "Second highest salary",
+        "C": "Highest salary",
+        "D": "Lowest salary"
+      },
+      "correctAnswer": "A",
+      "explanation": "OFFSET skips the first two rows after sorting, and FETCH NEXT returns the next row."
+    },
+    {
+      "question": "Which SQL operation retrieves hierarchical data using recursion?",
+      "options": {
+        "A": "Recursive CTE",
+        "B": "JOIN",
+        "C": "GROUP BY",
+        "D": "HAVING"
+      },
+      "correctAnswer": "A",
+      "explanation": "Recursive CTEs allow querying hierarchical or tree-like structures."
+    },
+    {
+      "question": "Which partitioning method distributes rows evenly using a hash function?",
+      "options": {
+        "A": "Range partitioning",
+        "B": "List partitioning",
+        "C": "Hash partitioning",
+        "D": "Vertical partitioning"
+      },
+      "correctAnswer": "C",
+      "explanation": "Hash partitioning distributes rows evenly based on a hashing algorithm."
+    },
+    {
+      "question": "Which SQL feature allows parallel processing of large analytical queries?",
+      "options": {
+        "A": "Window functions",
+        "B": "Triggers",
+        "C": "Constraints",
+        "D": "Indexes"
+      },
+      "correctAnswer": "A",
+      "explanation": "Window functions operate over partitions and are commonly used in large analytical queries."
+    },
+    {
+      "question": "Which query pattern can significantly degrade performance due to repeated scans?",
+      "options": {
+        "A": "Correlated subquery",
+        "B": "Index lookup",
+        "C": "Join query",
+        "D": "Aggregation"
+      },
+      "correctAnswer": "A",
+      "explanation": "Correlated subqueries execute once per outer row, causing repeated table scans."
+    },
+    {
+      "question": "Which SQL structure temporarily stores intermediate query results for reuse within a query?",
+      "options": {
+        "A": "CTE",
+        "B": "Index",
+        "C": "Trigger",
+        "D": "Constraint"
+      },
+      "correctAnswer": "A",
+      "explanation": "Common Table Expressions define temporary result sets usable within the query."
+    },
+    {
+      "question": "Which database concept minimizes redundant data while maintaining dependencies?",
+      "options": {
+        "A": "Denormalization",
+        "B": "Normalization",
+        "C": "Indexing",
+        "D": "Partitioning"
+      },
+      "correctAnswer": "B",
+      "explanation": "Normalization organizes tables to minimize redundancy and maintain dependencies."
+    },
+    {
+      "question": "Which SQL clause defines logical partitions for window functions?",
+      "options": {
+        "A": "PARTITION BY",
+        "B": "GROUP BY",
+        "C": "ORDER BY",
+        "D": "HAVING"
+      },
+      "correctAnswer": "A",
+      "explanation": "PARTITION BY divides rows into groups for window calculations."
+    },
+    {
+      "question": "Which SQL function calculates the relative standing of a row within its partition?",
+      "options": {
+        "A": "CUME_DIST()",
+        "B": "SUM()",
+        "C": "AVG()",
+        "D": "COUNT()"
+      },
+      "correctAnswer": "A",
+      "explanation": "CUME_DIST calculates the cumulative distribution of a row within a partition."
+    },
+    {
+      "question": "Which SQL technique reduces disk I/O by storing frequently accessed pages in memory?",
+      "options": {
+        "A": "Buffer caching",
+        "B": "Partitioning",
+        "C": "Normalization",
+        "D": "Clustering"
+      },
+      "correctAnswer": "A",
+      "explanation": "Buffer caching stores frequently accessed data pages in memory to reduce disk access."
+    },
+    {
+      "question": "Which SQL structure defines reusable logic that returns a table result?",
+      "options": {
+        "A": "Table-valued function",
+        "B": "Trigger",
+        "C": "Constraint",
+        "D": "Index"
+      },
+      "correctAnswer": "A",
+      "explanation": "Table-valued functions return tables and can be reused in queries."
+    },
+    {
+      "question": "Which query plan operator is commonly used when joining large unsorted datasets?",
+      "options": {
+        "A": "Hash Join",
+        "B": "Merge Join",
+        "C": "Nested Loop Join",
+        "D": "Cartesian Join"
+      },
+      "correctAnswer": "A",
+      "explanation": "Hash joins efficiently join large unsorted datasets using hash tables."
+    },
+    {
+      "question": "Which SQL function returns the last value in a window frame?",
+      "options": {
+        "A": "LAST_VALUE()",
+        "B": "FIRST_VALUE()",
+        "C": "ROW_NUMBER()",
+        "D": "NTILE()"
+      },
+      "correctAnswer": "A",
+      "explanation": "LAST_VALUE returns the final value within the defined window frame."
+    },
+    {
+      "question": "Which SQL mechanism prevents phantom reads in transactions?",
+      "options": {
+        "A": "SERIALIZABLE isolation level",
+        "B": "READ COMMITTED",
+        "C": "READ UNCOMMITTED",
+        "D": "AUTOCOMMIT"
+      },
+      "correctAnswer": "A",
+      "explanation": "SERIALIZABLE ensures full isolation and prevents phantom reads."
+    },
+    {
+      "question": "Which SQL command explicitly begins a transaction block?",
+      "options": {
+        "A": "BEGIN TRANSACTION",
+        "B": "START",
+        "C": "OPEN",
+        "D": "EXEC"
+      },
+      "correctAnswer": "A",
+      "explanation": "BEGIN TRANSACTION starts an explicit transaction."
+    },
+    {
+      "question": "Which SQL technique improves performance by precomputing aggregated values?",
+      "options": {
+        "A": "Materialized view",
+        "B": "Trigger",
+        "C": "Stored procedure",
+        "D": "Constraint"
+      },
+      "correctAnswer": "A",
+      "explanation": "Materialized views store computed results to improve query performance."
+    },
+    {
+      "question": "Which SQL architecture distributes data across multiple nodes for scalability?",
+      "options": {
+        "A": "Sharding",
+        "B": "Indexing",
+        "C": "Normalization",
+        "D": "Clustering"
+      },
+      "correctAnswer": "A",
+      "explanation": "Sharding distributes data across multiple database servers."
+    },
+    {
+      "question": "Which SQL function calculates the median value in advanced analytical queries?",
+      "options": {
+        "A": "PERCENTILE_CONT()",
+        "B": "SUM()",
+        "C": "COUNT()",
+        "D": "MIN()"
+      },
+      "correctAnswer": "A",
+      "explanation": "PERCENTILE_CONT calculates percentile values such as median."
+    },
+    {
+      "question": "Which SQL storage strategy organizes related rows together to improve access speed?",
+      "options": {
+        "A": "Table clustering",
+        "B": "Normalization",
+        "C": "Hash partitioning",
+        "D": "Aggregation"
+      },
+      "correctAnswer": "A",
+      "explanation": "Table clustering stores related rows together to optimize retrieval."
+    }
+  ]
+}
+}

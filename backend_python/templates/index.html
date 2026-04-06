@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Path Optimizer | Python Edition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="feature-tag">Powered by Flask & Transformers</span>
+            <h1>AI Learning Path</h1>
+            <p style="color: var(--text-muted);">Intelligent retrieval and generation engine</p>
+        </header>
+
+        <div class="glass-card">
+            <div class="input-group">
+                <input type="text" id="queryInput" placeholder="Ask anything about your learning path..." autofocus>
+                <button id="sendBtn">Query AI</button>
+            </div>
+            <div class="status">
+                <div class="status-dot"></div>
+                <span id="statusText">System Ready</span>
+            </div>
+        </div>
+
+        <div class="glass-card">
+            <h3 style="margin-bottom: 1rem; color: #818cf8;">AI Response</h3>
+            <div id="responseArea" class="response-area">Waiting for query...</div>
+        </div>
+
+        <div class="features">
+            <div class="glass-card" style="padding: 1.5rem; margin-bottom: 0;">
+                <h4 style="margin-bottom: 0.5rem; color: white;">RAG Framework</h4>
+                <p style="font-size: 0.875rem; color: var(--text-muted);">Vector retrieval with FAISS and ChromaDB integration.</p>
+            </div>
+            <div class="glass-card" style="padding: 1.5rem; margin-bottom: 0;">
+                <h4 style="margin-bottom: 0.5rem; color: white;">Machine Learning</h4>
+                <p style="font-size: 0.875rem; color: var(--text-muted);">Powered by Scikit-learn, NumPy, and Pandas.</p>
+            </div>
+            <div class="glass-card" style="padding: 1.5rem; margin-bottom: 0;">
+                <h4 style="margin-bottom: 0.5rem; color: white;">Deep Learning</h4>
+                <p style="font-size: 0.875rem; color: var(--text-muted);">Hugging Face Transformers and OpenAI API orchestration.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 410,
+    "domain_id": 1,
+    "name": "Python Foundations",
+    "difficulty": "easy",
+    "description": "Master the basic syntax, variables, and core logic of Python.",
+    "created_at": "2026-03-14T06:11:23.575Z"
+  },
+  {
+    "id": 411,
+    "domain_id": 1,
+    "name": "Core Python Implementation",
+    "difficulty": "medium",
+    "description": "Dive into data structures, functions, and standard libraries.",
+    "created_at": "2026-03-14T06:11:23.623Z"
+  },
+  {
+    "id": 412,
+    "domain_id": 1,
+    "name": "Advanced Python Architecture",
+    "difficulty": "hard",
+    "description": "Optimization, performance tuning, and professional software design.",
+    "created_at": "2026-03-14T06:11:23.630Z"
+  },
+  {
+    "id": 413,
+    "domain_id": 2,
+    "name": "Java Foundations",
+    "difficulty": "easy",
+    "description": "Master the basic syntax, variables, and core logic of Java.",
+    "created_at": "2026-03-14T06:11:23.661Z"
+  },
+  {
+    "id": 414,
+    "domain_id": 2,
+    "name": "Core Java Implementation",
+    "difficulty": "medium",
+    "description": "Dive into data structures, functions, and standard libraries.",
+    "created_at": "2026-03-14T06:11:23.666Z"
+  },
+  {
+    "id": 415,
+    "domain_id": 2,
+    "name": "Advanced Java Architecture",
+    "difficulty": "hard",
+    "description": "Optimization, performance tuning, and professional software design.",
+    "created_at": "2026-03-14T06:11:23.670Z"
+  },
+  {
+    "id": 416,
+    "domain_id": 5,
+    "name": "JavaScript Foundations",
+    "difficulty": "easy",
+    "description": "Master the basic syntax, variables, and core logic of JavaScript.",
+    "created_at": "2026-03-14T06:11:23.683Z"
+  },
+  {
+    "id": 417,
+    "domain_id": 5,
+    "name": "Core JavaScript Implementation",
+    "difficulty": "medium",
+    "description": "Dive into data structures, functions, and standard libraries.",
+    "created_at": "2026-03-14T06:11:23.689Z"
+  },
+  {
+    "id": 418,
+    "domain_id": 5,
+    "name": "Advanced JavaScript Architecture",
+    "difficulty": "hard",
+    "description": "Optimization, performance tuning, and professional software design.",
+    "created_at": "2026-03-14T06:11:23.693Z"
+  },
+  {
+    "id": 419,
+    "domain_id": 7,
+    "name": "Machine Learning Foundations",
+    "difficulty": "easy",
+    "description": "Master the basic syntax, variables, and core logic of Machine Learning.",
+    "created_at": "2026-03-14T06:11:23.705Z"
+  },
+  {
+    "id": 420,
+    "domain_id": 7,
+    "name": "Core Machine Learning Implementation",
+    "difficulty": "medium",
+    "description": "Dive into data structures, functions, and standard libraries.",
+    "created_at": "2026-03-14T06:11:23.710Z"
+  },
+  {
+    "id": 421,
+    "domain_id": 7,
+    "name": "Advanced Machine Learning Architecture",
+    "difficulty": "hard",
+    "description": "Optimization, performance tuning, and professional software design.",
+    "created_at": "2026-03-14T06:11:23.713Z"
+  },
+  {
+    "id": 422,
+    "domain_id": 3,
+    "name": "SQL Foundations",
+    "difficulty": "easy",
+    "description": "Master the basic syntax, variables, and core logic of SQL.",
+    "created_at": "2026-03-14T06:11:23.735Z"
+  },
+  {
+    "id": 423,
+    "domain_id": 3,
+    "name": "Core SQL Implementation",
+    "difficulty": "medium",
+    "description": "Dive into data structures, functions, and standard libraries.",
+    "created_at": "2026-03-14T06:11:23.740Z"
+  },
+  {
+    "id": 424,
+    "domain_id": 3,
+    "name": "Advanced SQL Architecture",
+    "difficulty": "hard",
+    "description": "Optimization, performance tuning, and professional software design.",
+    "created_at": "2026-03-14T06:11:23.743Z"
+  }
+]

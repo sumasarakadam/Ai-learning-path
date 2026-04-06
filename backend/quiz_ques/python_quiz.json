@@ -1,0 +1,1505 @@
+{
+  "domain": "Python",
+  "phases": {
+    "easy": [
+      {
+        "question": "What will be the output of the following Python code?",
+        "code": "a = [1,2,3]\nb = a\nb.append(4)\nprint(a)",
+        "options": {
+          "A": "[1,2,3]",
+          "B": "[1,2,3,4]",
+          "C": "[4]",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "Lists in Python are mutable objects. When we assign b = a, both variables reference the same list in memory. Therefore, modifying b also modifies a."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(type(lambda x: x))",
+        "options": {
+          "A": "<class 'lambda'>",
+          "B": "<class 'function'>",
+          "C": "<class 'generator'>",
+          "D": "<class 'object'>"
+        },
+        "correctAnswer": "B",
+        "explanation": "Lambda expressions create anonymous functions in Python. The type returned by type() is function."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(bool('False'))",
+        "options": {
+          "A": "False",
+          "B": "True",
+          "C": "None",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "Any non-empty string in Python evaluates to True in a boolean context, regardless of the actual text content."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(0.1 + 0.2 == 0.3)",
+        "options": {
+          "A": "True",
+          "B": "False",
+          "C": "None",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "Floating point numbers cannot represent certain decimal values exactly in binary. Therefore 0.1 + 0.2 results in 0.30000000000000004, making the comparison False."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print([i for i in range(3)])",
+        "options": {
+          "A": "[0,1,2]",
+          "B": "[1,2,3]",
+          "C": "[0,1,2,3]",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "range(3) produces the numbers 0, 1, and 2. The list comprehension collects them into a list."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(type((1)))",
+        "options": {
+          "A": "tuple",
+          "B": "int",
+          "C": "list",
+          "D": "set"
+        },
+        "correctAnswer": "B",
+        "explanation": "(1) is just an integer surrounded by parentheses. To create a tuple with one element, we must include a comma like (1,)."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(type((1,)))",
+        "options": {
+          "A": "int",
+          "B": "tuple",
+          "C": "list",
+          "D": "set"
+        },
+        "correctAnswer": "B",
+        "explanation": "The trailing comma creates a single-element tuple. Therefore the type is tuple."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(len({1,1,2,2,3}))",
+        "options": {
+          "A": "5",
+          "B": "4",
+          "C": "3",
+          "D": "Error"
+        },
+        "correctAnswer": "C",
+        "explanation": "Sets only store unique elements. Duplicate values are removed automatically."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(isinstance(True, int))",
+        "options": {
+          "A": "True",
+          "B": "False",
+          "C": "None",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "In Python, bool is a subclass of int. Therefore True behaves like the integer 1 and isinstance(True, int) returns True."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print('5' * 3)",
+        "options": {
+          "A": "15",
+          "B": "555",
+          "C": "5 5 5",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "Multiplying a string by an integer repeats the string that many times."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print({1,2,3} & {2,3,4})",
+        "options": {
+          "A": "{1,2,3,4}",
+          "B": "{2,3}",
+          "C": "{1,4}",
+          "D": "{}"
+        },
+        "correctAnswer": "B",
+        "explanation": "The '&' operator performs set intersection, returning elements common to both sets."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "x = (i*i for i in range(3))\nprint(type(x))",
+        "options": {
+          "A": "<class 'list'>",
+          "B": "<class 'tuple'>",
+          "C": "<class 'generator'>",
+          "D": "<class 'set'>"
+        },
+        "correctAnswer": "C",
+        "explanation": "Expressions inside parentheses with a for loop create a generator expression."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(sum([True, True, False]))",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "0",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "True is treated as 1 and False as 0 when used in arithmetic operations."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print('Python'[::-1])",
+        "options": {
+          "A": "Python",
+          "B": "nohtyP",
+          "C": "Error",
+          "D": "None"
+        },
+        "correctAnswer": "B",
+        "explanation": "The slice step of -1 reverses the string."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(list(map(lambda x: x+1, [1,2,3])))",
+        "options": {
+          "A": "[2,3,4]",
+          "B": "[1,2,3]",
+          "C": "[3,4,5]",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "The lambda function adds 1 to each element. map() applies it to all list elements."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(type({}))",
+        "options": {
+          "A": "dict",
+          "B": "set",
+          "C": "list",
+          "D": "tuple"
+        },
+        "correctAnswer": "A",
+        "explanation": "An empty {} creates a dictionary. To create an empty set we must use set()."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(bool([]), bool([0]))",
+        "options": {
+          "A": "False False",
+          "B": "False True",
+          "C": "True False",
+          "D": "True True"
+        },
+        "correctAnswer": "B",
+        "explanation": "An empty list evaluates to False, while a non-empty list evaluates to True."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "a = 'abc'\nb = a\nprint(a is b)",
+        "options": {
+          "A": "True",
+          "B": "False",
+          "C": "None",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "Python interns small immutable strings. Both variables refer to the same object."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print([i for i in range(5) if i % 2])",
+        "options": {
+          "A": "[0,2,4]",
+          "B": "[1,3]",
+          "C": "[1,2,3]",
+          "D": "[0,1]"
+        },
+        "correctAnswer": "B",
+        "explanation": "The condition keeps numbers where i % 2 is True (odd numbers)."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print('Python'[:3])",
+        "options": {
+          "A": "Pyt",
+          "B": "yth",
+          "C": "Python",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "Slice [:3] returns characters from index 0 up to but not including index 3."
+      },
+      {
+        "question": "What will be the output of the following Python code?",
+        "code": "a = [1,2,3]\nb = a\nb.append(4)\nprint(a)",
+        "options": {
+          "A": "[1,2,3]",
+          "B": "[1,2,3,4]",
+          "C": "[4]",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "Lists in Python are mutable objects. When we assign b = a, both variables reference the same list in memory. Therefore, modifying b also modifies a."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(type(lambda x: x))",
+        "options": {
+          "A": "<class 'lambda'>",
+          "B": "<class 'function'>",
+          "C": "<class 'generator'>",
+          "D": "<class 'object'>"
+        },
+        "correctAnswer": "B",
+        "explanation": "Lambda expressions create anonymous functions in Python. The type returned by type() is function."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(bool('False'))",
+        "options": {
+          "A": "False",
+          "B": "True",
+          "C": "None",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "Any non-empty string in Python evaluates to True in a boolean context, regardless of the actual text content."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(0.1 + 0.2 == 0.3)",
+        "options": {
+          "A": "True",
+          "B": "False",
+          "C": "None",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "Floating point numbers cannot represent certain decimal values exactly in binary. Therefore 0.1 + 0.2 results in 0.30000000000000004, making the comparison False."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print([i for i in range(3)])",
+        "options": {
+          "A": "[0,1,2]",
+          "B": "[1,2,3]",
+          "C": "[0,1,2,3]",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "range(3) produces the numbers 0, 1, and 2. The list comprehension collects them into a list."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(type((1)))",
+        "options": {
+          "A": "tuple",
+          "B": "int",
+          "C": "list",
+          "D": "set"
+        },
+        "correctAnswer": "B",
+        "explanation": "(1) is just an integer surrounded by parentheses. To create a tuple with one element, we must include a comma like (1,)."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(type((1,)))",
+        "options": {
+          "A": "int",
+          "B": "tuple",
+          "C": "list",
+          "D": "set"
+        },
+        "correctAnswer": "B",
+        "explanation": "The trailing comma creates a single-element tuple. Therefore the type is tuple."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(len({1,1,2,2,3}))",
+        "options": {
+          "A": "5",
+          "B": "4",
+          "C": "3",
+          "D": "Error"
+        },
+        "correctAnswer": "C",
+        "explanation": "Sets only store unique elements. Duplicate values are removed automatically."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(isinstance(True, int))",
+        "options": {
+          "A": "True",
+          "B": "False",
+          "C": "None",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "In Python, bool is a subclass of int. Therefore True behaves like the integer 1 and isinstance(True, int) returns True."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print('5' * 3)",
+        "options": {
+          "A": "15",
+          "B": "555",
+          "C": "5 5 5",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "Multiplying a string by an integer repeats the string that many times."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print({1,2,3} & {2,3,4})",
+        "options": {
+          "A": "{1,2,3,4}",
+          "B": "{2,3}",
+          "C": "{1,4}",
+          "D": "{}"
+        },
+        "correctAnswer": "B",
+        "explanation": "The '&' operator performs set intersection, returning elements common to both sets."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "x = (i*i for i in range(3))\nprint(type(x))",
+        "options": {
+          "A": "<class 'list'>",
+          "B": "<class 'tuple'>",
+          "C": "<class 'generator'>",
+          "D": "<class 'set'>"
+        },
+        "correctAnswer": "C",
+        "explanation": "Expressions inside parentheses with a for loop create a generator expression."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(sum([True, True, False]))",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "0",
+          "D": "Error"
+        },
+        "correctAnswer": "B",
+        "explanation": "True is treated as 1 and False as 0 when used in arithmetic operations."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print('Python'[::-1])",
+        "options": {
+          "A": "Python",
+          "B": "nohtyP",
+          "C": "Error",
+          "D": "None"
+        },
+        "correctAnswer": "B",
+        "explanation": "The slice step of -1 reverses the string."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(list(map(lambda x: x+1, [1,2,3])))",
+        "options": {
+          "A": "[2,3,4]",
+          "B": "[1,2,3]",
+          "C": "[3,4,5]",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "The lambda function adds 1 to each element. map() applies it to all list elements."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(type({}))",
+        "options": {
+          "A": "dict",
+          "B": "set",
+          "C": "list",
+          "D": "tuple"
+        },
+        "correctAnswer": "A",
+        "explanation": "An empty {} creates a dictionary. To create an empty set we must use set()."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print(bool([]), bool([0]))",
+        "options": {
+          "A": "False False",
+          "B": "False True",
+          "C": "True False",
+          "D": "True True"
+        },
+        "correctAnswer": "B",
+        "explanation": "An empty list evaluates to False, while a non-empty list evaluates to True."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "a = 'abc'\nb = a\nprint(a is b)",
+        "options": {
+          "A": "True",
+          "B": "False",
+          "C": "None",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "Python interns small immutable strings. Both variables refer to the same object."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print([i for i in range(5) if i % 2])",
+        "options": {
+          "A": "[0,2,4]",
+          "B": "[1,3]",
+          "C": "[1,2,3]",
+          "D": "[0,1]"
+        },
+        "correctAnswer": "B",
+        "explanation": "The condition keeps numbers where i % 2 is True (odd numbers)."
+      },
+      {
+        "question": "What will be the output?",
+        "code": "print('Python'[:3])",
+        "options": {
+          "A": "Pyt",
+          "B": "yth",
+          "C": "Python",
+          "D": "Error"
+        },
+        "correctAnswer": "A",
+        "explanation": "Slice [:3] returns characters from index 0 up to but not including index 3."
+      }
+    ],
+      
+    "medium": [
+      {
+      "question": "What will be the output?",
+      "code": "def func(x, lst=[]):\n    lst.append(x)\n    return lst\n\nprint(func(1))\nprint(func(2))",
+      "options": {
+        "A": "[1] [2]",
+        "B": "[1] [1,2]",
+        "C": "[1,2] [1,2]",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "Default mutable arguments are evaluated only once when the function is defined. The same list is reused in both calls."
+     },
+      {
+      "question": "What will be the output?",
+      "code": "a = [1,2,3]\nb = a\nc = a.copy()\nb.append(4)\nprint(c)",
+      "options": {
+        "A": "[1,2,3]",
+        "B": "[1,2,3,4]",
+        "C": "[4]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "copy() creates a shallow copy. Changes made through reference b affect a but not c."
+      },
+      {
+      "question": "What will be the output?",
+      "code": "print([i for i in range(5) if i % 2 == 0])",
+      "options": {
+        "A": "[1,3]",
+        "B": "[0,2,4]",
+        "C": "[2,4]",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "The list comprehension filters even numbers from range(5)."
+      },
+      {
+      "question": "What will be the output?",
+      "code": "print({i:i*i for i in range(3)})",
+      "options": {
+        "A": "{0:0,1:1,2:4}",
+        "B": "{0,1,4}",
+        "C": "[0,1,4]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Dictionary comprehension creates key-value pairs where value is square of key."
+      },
+      {
+      "question": "What will be the output?",
+      "code": "print(list(zip([1,2],[3,4])))",
+      "options": {
+        "A": "[(1,3),(2,4)]",
+        "B": "[1,2,3,4]",
+        "C": "[(1,2),(3,4)]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "zip pairs elements from both iterables position-wise."
+      },
+      {
+      "question": "What will be the output?",
+      "code": "print([i*j for i in range(2) for j in range(2)])",
+      "options": {
+        "A": "[0,0,0,1]",
+        "B": "[0,1,2]",
+        "C": "[0,1,0,1]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Nested loops inside list comprehension produce multiplication results for each pair."
+      },
+      {
+      "question": "What will be the output?",
+      "code": "print(sum(i for i in range(4)))",
+      "options": {
+        "A": "10",
+        "B": "6",
+        "C": "4",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "Generator expression yields numbers 0,1,2,3. Their sum is 6."
+      },
+      {
+      "question": "What will be the output?",
+      "code": "a = (i*i for i in range(3))\nprint(list(a)); print(list(a))",
+      "options": {
+        "A": "[0,1,4] [0,1,4]",
+        "B": "[0,1,4] []",
+        "C": "[] [0,1,4]",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "Generators are exhausted after iteration. The second call produces an empty list."
+      },
+      {
+      "question": "What will be the output?",
+      "code": "print(list(map(str,[1,2,3])))",
+      "options": {
+        "A": "['1','2','3']",
+        "B": "[1,2,3]",
+        "C": "['123']",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "map applies the str function to each element."
+      },
+      {
+      "question": "What will be the output?",
+      "code": "print(list(filter(lambda x: x>2,[1,2,3,4])))",
+      "options": {
+        "A": "[3,4]",
+        "B": "[1,2]",
+        "C": "[4]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "filter keeps elements satisfying the condition x>2."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print([x**2 for x in range(4) if x%2])",
+      "options": {
+        "A": "[1,9]",
+        "B": "[0,4]",
+        "C": "[1,4]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Only odd numbers from range(4) are squared."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(list(enumerate(['a','b','c'])))",
+      "options": {
+        "A": "[(0,'a'),(1,'b'),(2,'c')]",
+        "B": "['a','b','c']",
+        "C": "[0,1,2]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "enumerate pairs index with each element."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(sorted([3,1,2], reverse=True))",
+      "options": {
+        "A": "[1,2,3]",
+        "B": "[3,2,1]",
+        "C": "[3,1,2]",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "reverse=True sorts the list in descending order."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(type(iter([1,2,3])))",
+      "options": {
+        "A": "list_iterator",
+        "B": "list",
+        "C": "tuple",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "iter() returns an iterator object."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(next(iter([10,20,30])))",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "next retrieves the first value from the iterator."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(list(reversed([1,2,3])))",
+      "options": {
+        "A": "[3,2,1]",
+        "B": "[1,2,3]",
+        "C": "[2,1,3]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "reversed returns elements in reverse order."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(len(set([1,2,2,3,3])))",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "2",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Sets remove duplicates automatically."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print({1,2} | {2,3})",
+      "options": {
+        "A": "{1,2,3}",
+        "B": "{2}",
+        "C": "{1}",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "The union operator combines unique elements from both sets."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print({1,2,3} - {2})",
+      "options": {
+        "A": "{1,3}",
+        "B": "{2}",
+        "C": "{1,2,3}",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Set difference removes elements present in the second set."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print('python'.count('o'))",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "0",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "The count() method counts occurrences of a substring."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print('python'.startswith('py'))",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "startswith checks if a string begins with a given prefix."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print('python'.endswith('on'))",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "endswith checks if a string ends with the specified substring."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print('hello world'.split())",
+      "options": {
+        "A": "['hello','world']",
+        "B": "['hello world']",
+        "C": "[hello,world]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "split without arguments separates words by whitespace."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print('-'.join(['a','b','c']))",
+      "options": {
+        "A": "a-b-c",
+        "B": "abc",
+        "C": "a b c",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "join concatenates elements using '-' as separator."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(bool({}))",
+      "options": {
+        "A": "False",
+        "B": "True",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Empty collections evaluate to False in boolean context."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(bool({1:2}))",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Non-empty collections evaluate to True."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(len({1:2,3:4}))",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "1",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Dictionary length equals number of key-value pairs."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print([i for i in 'abc'])",
+      "options": {
+        "A": "['a','b','c']",
+        "B": "[abc]",
+        "C": "['abc']",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Iterating over a string yields each character."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(tuple([1,2,3]))",
+      "options": {
+        "A": "(1,2,3)",
+        "B": "[1,2,3]",
+        "C": "{1,2,3}",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "tuple() converts the list to a tuple."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(list((1,2,3)))",
+      "options": {
+        "A": "[1,2,3]",
+        "B": "(1,2,3)",
+        "C": "{1,2,3}",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "list() converts the tuple to a list."
+    },
+ 
+    {
+      "question": "What will be the output?",
+      "code": "def f():\n    try:\n        return 'A'\n    finally:\n        return 'B'\nprint(f())",
+      "options": {
+        "A": "A",
+        "B": "B",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "The finally block always executes after try. If a return statement exists inside finally, it overrides the return value from the try block."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "x = [1,2,3]\ny = x\ny += [4]\nprint(x)",
+      "options": {
+        "A": "[1,2,3]",
+        "B": "[1,2,3,4]",
+        "C": "[4]",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "The += operator modifies the list in-place when used with lists. Since x and y reference the same object, x is also modified."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(list(range(-2,2)))",
+      "options": {
+        "A": "[-2,-1,0,1]",
+        "B": "[-2,-1,0,1,2]",
+        "C": "[-2,-1,0]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "range(start, stop) generates numbers from start up to but not including stop."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print({x for x in 'banana'})",
+      "options": {
+        "A": "{'b','a','n'}",
+        "B": "{'banana'}",
+        "C": "{'b','a','n','a'}",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Set comprehension removes duplicates automatically. Only unique characters remain."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print((lambda x: x+3)(7))",
+      "options": {
+        "A": "10",
+        "B": "7",
+        "C": "3",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "A lambda function is immediately invoked with argument 7, returning 7+3."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(type((i for i in range(2))))",
+      "options": {
+        "A": "<class 'list'>",
+        "B": "<class 'generator'>",
+        "C": "<class 'tuple'>",
+        "D": "<class 'set'>"
+      },
+      "correctAnswer": "B",
+      "explanation": "Parentheses with a for-loop expression create a generator expression."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "a = [1,2,3]\nprint(a.pop(), a)",
+      "options": {
+        "A": "3 [1,2]",
+        "B": "1 [2,3]",
+        "C": "3 [1,2,3]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "pop() removes and returns the last element of the list."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(sorted('cab'))",
+      "options": {
+        "A": "['a','b','c']",
+        "B": "['c','a','b']",
+        "C": "cab",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "sorted() sorts characters alphabetically and returns them as a list."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(list(map(len,['a','ab','abc'])))",
+      "options": {
+        "A": "[1,2,3]",
+        "B": "[3,2,1]",
+        "C": "[1,1,1]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "map applies the len function to each string."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(list(filter(None,[0,1,2,'',3])))",
+      "options": {
+        "A": "[1,2,3]",
+        "B": "[0,1,2,3]",
+        "C": "[1,2,'',3]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "filter(None, iterable) removes elements that evaluate to False such as 0 and empty strings."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "a=[1,2,3]\nprint(a[::-2])",
+      "options": {
+        "A": "[3,1]",
+        "B": "[1,3]",
+        "C": "[2]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "A negative step slices the list in reverse order while skipping elements."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(len({'a':1,'b':2,'c':3}.keys()))",
+      "options": {
+        "A": "3",
+        "B": "2",
+        "C": "1",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "keys() returns a view object containing dictionary keys."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(all([1,2,3]))",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "All elements are truthy numbers, so all() returns True."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(any([0,0,0]))",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "any() returns True if at least one element is truthy. All values are 0, which is False."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print({1,2}.issubset({1,2,3}))",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "issubset checks if all elements of the first set are contained in the second set."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print({1,2}.issuperset({2}))",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "issuperset checks if a set contains all elements of another set."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(tuple(range(3)))",
+      "options": {
+        "A": "(0,1,2)",
+        "B": "(1,2,3)",
+        "C": "[0,1,2]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "range(3) produces 0,1,2 which are converted into a tuple."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(type({x:x for x in range(2)}))",
+      "options": {
+        "A": "<class 'dict'>",
+        "B": "<class 'set'>",
+        "C": "<class 'list'>",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "This is a dictionary comprehension creating key-value pairs."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print('python'.index('t'))",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "The character 't' appears at index position 3."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(len([i for i in range(10) if i%3==0]))",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "Numbers divisible by 3 in range(10) are 0,3,6,9 so the length is 4."
+    }
+  ],
+  
+  "hard": [
+    {
+      "question": "What will be the output?",
+      "code": "a = [1,2,3]\nprint(id(a), id(a[:]))",
+      "options": {
+        "A": "Same ids",
+        "B": "Different ids",
+        "C": "Error",
+        "D": "None"
+      },
+      "correctAnswer": "B",
+      "explanation": "Slicing a list creates a new list object. Therefore the two lists have different memory addresses."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "def outer():\n    x = 10\n    def inner():\n        print(x)\n    return inner\nf = outer()\nf()",
+      "options": {
+        "A": "10",
+        "B": "Error",
+        "C": "None",
+        "D": "0"
+      },
+      "correctAnswer": "A",
+      "explanation": "Inner functions remember variables from their enclosing scope. This is called a closure."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print([i for i in range(3)] is [i for i in range(3)])",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "Each list comprehension creates a new list object. Therefore their identities differ."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print((lambda x: lambda y: x+y)(3)(4))",
+      "options": {
+        "A": "7",
+        "B": "3",
+        "C": "4",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "The outer lambda captures x=3 and returns another lambda which adds y."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "def f():\n    yield 1\n    yield 2\ng = f()\nprint(next(g), next(g))",
+      "options": {
+        "A": "1 2",
+        "B": "2 1",
+        "C": "1 1",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Generators yield values sequentially using next()."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(type((i for i in range(2))))",
+      "options": {
+        "A": "<class 'generator'>",
+        "B": "<class 'list'>",
+        "C": "<class 'tuple'>",
+        "D": "<class 'set'>"
+      },
+      "correctAnswer": "A",
+      "explanation": "Parentheses with a loop expression create a generator expression."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "class A:\n    pass\nprint(type(A))",
+      "options": {
+        "A": "<class 'type'>",
+        "B": "<class 'object'>",
+        "C": "<class 'class'>",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Classes in Python are objects created by the metaclass 'type'."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(type(type(1)))",
+      "options": {
+        "A": "<class 'int'>",
+        "B": "<class 'type'>",
+        "C": "<class 'object'>",
+        "D": "Error"
+      },
+      "correctAnswer": "B",
+      "explanation": "type(1) is int, and the type of int is type."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "a = (1,2,[3,4])\na[2].append(5)\nprint(a)",
+      "options": {
+        "A": "(1,2,[3,4,5])",
+        "B": "(1,2,[3,4])",
+        "C": "Error",
+        "D": "None"
+      },
+      "correctAnswer": "A",
+      "explanation": "Tuples are immutable but can contain mutable objects like lists which can be modified."
+    },
+    {
+      "question": "What will be the output?",
+      "code": "print(bool(object()))",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "None",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "All objects are truthy by default unless __bool__ or __len__ returns False."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print([i*i for i in range(5) if i%2])",
+      "options": {
+        "A": "[1,9]",
+        "B": "[4,16]",
+        "C": "[1,4]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Odd numbers from range(5) are 1 and 3. Their squares are 1 and 9."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print((1,2)+(3,4))",
+      "options": {
+        "A": "(1,2,3,4)",
+        "B": "(4,6)",
+        "C": "Error",
+        "D": "[1,2,3,4]"
+      },
+      "correctAnswer": "A",
+      "explanation": "Tuple concatenation joins elements of both tuples."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print({1,2,3}.pop())",
+      "options": {
+        "A": "Random element",
+        "B": "1",
+        "C": "Error",
+        "D": "None"
+      },
+      "correctAnswer": "A",
+      "explanation": "Set pop removes and returns an arbitrary element."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(''.join(reversed('abc')))",
+      "options": {
+        "A": "cba",
+        "B": "abc",
+        "C": "bac",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "reversed returns characters in reverse order which join concatenates."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(len({i for i in 'mississippi'}))",
+      "options": {
+        "A": "4",
+        "B": "11",
+        "C": "5",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "Unique characters are m,i,s,p so total 4."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(type({x:x for x in range(3)}))",
+      "options": {
+        "A": "<class 'dict'>",
+        "B": "<class 'set'>",
+        "C": "<class 'list'>",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "This is dictionary comprehension."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print({1,2} & {2,3})",
+      "options": {
+        "A": "{2}",
+        "B": "{1,2,3}",
+        "C": "{}",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "The & operator performs set intersection."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(sum(range(5)))",
+      "options": {
+        "A": "10",
+        "B": "15",
+        "C": "5",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "range(5) produces 0+1+2+3+4 = 10."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(type(None))",
+      "options": {
+        "A": "NoneType",
+        "B": "None",
+        "C": "object",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "None has its own type called NoneType."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(bool([]), bool([0]))",
+      "options": {
+        "A": "False True",
+        "B": "True False",
+        "C": "False False",
+        "D": "True True"
+      },
+      "correctAnswer": "A",
+      "explanation": "Empty list is False. Non-empty list is True even if element is 0."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(len([[]]))",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "The list contains one element which is another empty list."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(type(iter('abc')))",
+      "options": {
+        "A": "str_iterator",
+        "B": "list",
+        "C": "tuple",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "iter() returns an iterator object for the string."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(next(iter([10,20,30])))",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "next retrieves the first value from iterator."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(list(map(lambda x:x*2,[1,2,3])))",
+      "options": {
+        "A": "[2,4,6]",
+        "B": "[1,2,3]",
+        "C": "[3,6,9]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "map applies lambda to each element."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(list(filter(lambda x:x%2,[1,2,3,4])))",
+      "options": {
+        "A": "[1,3]",
+        "B": "[2,4]",
+        "C": "[1,2]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "The lambda keeps numbers with remainder when divided by 2 (odd numbers)."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(sorted([3,1,2]))",
+      "options": {
+        "A": "[1,2,3]",
+        "B": "[3,2,1]",
+        "C": "[3,1,2]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "sorted returns elements in ascending order."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(list(zip([1,2],[3,4])))",
+      "options": {
+        "A": "[(1,3),(2,4)]",
+        "B": "[1,2,3,4]",
+        "C": "[(1,2),(3,4)]",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "zip pairs elements position-wise."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(type({}))",
+      "options": {
+        "A": "dict",
+        "B": "set",
+        "C": "list",
+        "D": "tuple"
+      },
+      "correctAnswer": "A",
+      "explanation": "An empty {} creates a dictionary."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print(type(set()))",
+      "options": {
+        "A": "set",
+        "B": "dict",
+        "C": "list",
+        "D": "tuple"
+      },
+      "correctAnswer": "A",
+      "explanation": "set() creates an empty set."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print('python'.upper())",
+      "options": {
+        "A": "PYTHON",
+        "B": "python",
+        "C": "Python",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "upper converts all characters to uppercase."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print('HELLO'.lower())",
+      "options": {
+        "A": "hello",
+        "B": "HELLO",
+        "C": "Hello",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "lower converts string to lowercase."
+    },
+
+    {
+      "question": "What will be the output?",
+      "code": "print('abc'.replace('b','x'))",
+      "options": {
+        "A": "axc",
+        "B": "abc",
+        "C": "xbc",
+        "D": "Error"
+      },
+      "correctAnswer": "A",
+      "explanation": "replace substitutes substring occurrences."
+    }
+  ]
+}
+}

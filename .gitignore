@@ -1,0 +1,27 @@
+# Dependency directories
+node_modules/
+frontend/frontend1/node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+*.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project-specific
+.vscode/
+.idea/
