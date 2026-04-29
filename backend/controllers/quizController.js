@@ -68,12 +68,12 @@ export const getQuizzesByTopic = async (req, res) => {
     let result;
     if (difficulty && difficulty !== 'all') {
       result = await query(
-        'SELECT * FROM quizzes WHERE topic_id = $1 AND difficulty = $2 ORDER BY created_at ASC',
+        'SELECT * FROM quizzes WHERE topic_id = $1 AND difficulty = $2 ORDER BY RANDOM()',
         [topicId, difficulty.toLowerCase()]
       );
     } else {
       result = await query(
-        'SELECT * FROM quizzes WHERE topic_id = $1 ORDER BY created_at ASC',
+        'SELECT * FROM quizzes WHERE topic_id = $1 ORDER BY RANDOM()',
         [topicId]
       );
     }
